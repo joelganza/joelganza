@@ -40,9 +40,14 @@ React Native via Expo for mobile, Next.js for web and dashboards, NestJS or Expr
 
 A couple of things I'm building right now — representative of how I work, not the limits of what I build.
 
-### Imboni — urban safety and emergency response
+### ASILI
 
-*Imboni* means observer, or guardian, in Kinyarwanda. An AI-assisted platform for reporting, triaging, and routing urban emergencies, with a mobile reporting surface for citizens and a real-time operations dashboard for responders. The interesting problems are geospatial routing, triage under uncertainty, and an interface that stays readable when someone is panicking.
+ASILI is a smart-city sustainability platform that helps Rwandan communities keep neighborhoods clean,
+manage waste better, and build greener cities through everyday action.
+
+###Kivelo
+
+KIVELO is an intelligent personal finance web application designed to simplify money management for individuals in Rwanda. Built around natural language interaction and localized financial workflows, KIVELO helps users track spending, manage multi-channel wallets, and reach savings goals in Rwandan Francs (RWF).
 
 ### UMUSARURO — digital harvest ledger
 
