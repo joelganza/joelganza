@@ -45,7 +45,7 @@ A couple of things I'm building right now — representative of how I work, not 
 ASILI is a smart-city sustainability platform that helps Rwandan communities keep neighborhoods clean,
 manage waste better, and build greener cities through everyday action.
 
-###Kivelo
+### Kivelo
 
 KIVELO is an intelligent personal finance web application designed to simplify money management for individuals in Rwanda. Built around natural language interaction and localized financial workflows, KIVELO helps users track spending, manage multi-channel wallets, and reach savings goals in Rwandan Francs (RWF).
 
